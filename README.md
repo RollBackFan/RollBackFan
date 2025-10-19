@@ -20,8 +20,8 @@ Cybersecurity training with the SOC department at STC in Riyadh, Saudi Arabia
 Automatic ball balancing beam with PID control:  
  
 ## Languages
-Arabic
-English
+Arabic  
+English  
 Basic understanding of Mandarin
 <!--
 **RollBackFan/RollBackFan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
