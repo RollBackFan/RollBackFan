@@ -1,7 +1,7 @@
 # Hi there 👋 I'm Yaman Dawod  
 Computer Engineering Student at PSUT  
 dawodyaman@gmail.com  
-+(962) 7 8252 8946  
++(962) 78 252 8946  
 ## About me  
 Highly motivated and hardworking individual with a strong passion for computers and emerging
 technologies. Equipped with foundational coding knowledge and a proactive attitude toward continuous
