@@ -21,8 +21,7 @@ Automatic ball balancing beam with PID control:
  
 ## Languages
 Arabic  
-English  
-Basic understanding of Mandarin
+English
 <!--
 **RollBackFan/RollBackFan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
