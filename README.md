@@ -8,7 +8,7 @@ technologies. Equipped with foundational coding knowledge and a proactive attitu
 learning, I am especially excited to expand my skills. Eager to apply my knowledge and grow within a
 dynamic, forward-thinking role
 ## Proficiencies
-**Languages:** C, C++, Assembly, SQL  
+**Languages:** C, C++, Assembly, SQL, Python
 **Tools:** Matlab, AutoCAD, Microsoft Office Suite  
 **Hardware:** Arduino UNO, Intel 8086, PIC16F877A  
 ## Training
